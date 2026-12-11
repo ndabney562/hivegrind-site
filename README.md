@@ -1,10 +1,22 @@
-# HiveTempo Studio Site
+<div align="center">
 
-The marketing, support, and legal website for HiveTempo Studio, a multi-brand creator studio and channel-aware AI coach for iPhone. **[Visit the live site](https://ndabney562.github.io/hivetempo-site/)**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/hivetempo-site-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/hivetempo-site-light.svg">
+  <img alt="HiveMind AI (HiveTempo)" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/hivetempo-site-dark.svg" width="100%">
+</picture>
 
-![Static HTML](https://img.shields.io/badge/Stack-Static%20HTML-D97706?style=flat-square&labelColor=0F172A)
-![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-D97706?style=flat-square&labelColor=0F172A)
-![Pages](https://img.shields.io/badge/Pages-4%20HTML%20Documents-D97706?style=flat-square&labelColor=0F172A)
+<h1>HiveMind AI (HiveTempo)</h1>
+
+<p><b>Marketing landing page and privacy documentation for HiveMind AI (formerly HiveTempo)</b></p>
+
+<p><a href="https://ndabney562.github.io/hivetempo-site/"><b>Visit Site</b></a> · <code>HTML · CSS · GitHub Pages</code></p>
+
+<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+
+</div>
+
+<br/>
 
 ## Pages
 
@@ -16,3 +28,29 @@ The marketing, support, and legal website for HiveTempo Studio, a multi-brand cr
 ## Deployment
 
 Hosted as static HTML on GitHub Pages from `main` (root directory, `.nojekyll` enabled). See [DEPLOY_GUIDE.md](DEPLOY_GUIDE.md) for Cloudflare Pages and GitHub Pages setup notes.
+
+<br/>
+
+## Connected Projects
+
+| Project | Relationship | Links |
+|---|---|---|
+| **HiveMind (Phone App)** | Phone-first PWA & Shortcuts AI router | [Live](https://ndabney562.github.io/hivemind-app/) · [Repository](https://github.com/ndabney562/hivemind-app) |
+| **HiveDesign** | Shared SwiftUI design system powering Hive apps | [Repository](https://github.com/ndabney562/hive-design) |
+| **HiveKit** | Shared Swift feed sync & Keychain logic | [Repository](https://github.com/ndabney562/hive-kit) |
+| **HiveMind Studio** | HiveMind Studio social publishing platform | [Live](https://ndabney562.github.io/hivemind-studio/) · [Repository](https://github.com/ndabney562/hivemind-studio) |
+| **HiveMind Legal** | Legal terms & OAuth verification assets | [Live](https://ndabney562.github.io/hivemind-studio-legal/) · [Repository](https://github.com/ndabney562/hivemind-studio-legal) |
+
+<br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-light.svg">
+  <img alt="" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg" width="100%">
+</picture>
+
+<sub>Part of <a href="https://github.com/ndabney562">Noah Dabney (@ndabney562)</a> · Editorial Engineering Studio</sub>
+
+</div>
