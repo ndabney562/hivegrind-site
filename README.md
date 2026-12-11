@@ -6,15 +6,13 @@
   <img alt="HiveMind AI (HiveTempo)" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/hivetempo-site-dark.svg" width="100%">
 </picture>
 
-<h1>HiveMind AI (HiveTempo)</h1>
+<br/>
 
-<p><b>Marketing landing page and privacy documentation for HiveMind AI (formerly HiveTempo)</b></p>
-
-<p><a href="https://ndabney562.github.io/hivetempo-site/"><b>Visit Site</b></a> · <code>HTML · CSS · GitHub Pages</code></p>
-
-<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+<p><a href="https://ndabney562.github.io/hivetempo-site/"><b>Visit Site</b></a> · <code>HTML · CSS · GitHub Pages</code> · <a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
 
 </div>
+
+<br/>
 
 <br/>
 
@@ -33,13 +31,20 @@ Hosted as static HTML on GitHub Pages from `main` (root directory, `.nojekyll` e
 
 ## Connected Projects
 
-| Project | Relationship | Links |
-|---|---|---|
-| **HiveMind (Phone App)** | Phone-first PWA & Shortcuts AI router | [Live](https://ndabney562.github.io/hivemind-app/) · [Repository](https://github.com/ndabney562/hivemind-app) |
-| **HiveDesign** | Shared SwiftUI design system powering Hive apps | [Repository](https://github.com/ndabney562/hive-design) |
-| **HiveKit** | Shared Swift feed sync & Keychain logic | [Repository](https://github.com/ndabney562/hive-kit) |
-| **HiveMind Studio** | HiveMind Studio social publishing platform | [Live](https://ndabney562.github.io/hivemind-studio/) · [Repository](https://github.com/ndabney562/hivemind-studio) |
-| **HiveMind Legal** | Legal terms & OAuth verification assets | [Live](https://ndabney562.github.io/hivemind-studio-legal/) · [Repository](https://github.com/ndabney562/hivemind-studio-legal) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><b>HiveMind (Phone App)</b><br/><sub>Phone-first PWA & Shortcuts AI router</sub><br/><a href="https://ndabney562.github.io/hivemind-app/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-app">Repository</a></td>
+    <td width="50%" valign="top"><b>HiveDesign</b><br/><sub>Shared SwiftUI design system powering Hive apps</sub><br/><a href="https://github.com/ndabney562/hive-design">Repository</a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>HiveKit</b><br/><sub>Shared Swift feed sync & Keychain logic</sub><br/><a href="https://github.com/ndabney562/hive-kit">Repository</a></td>
+    <td width="50%" valign="top"><b>HiveMind Studio</b><br/><sub>HiveMind Studio social publishing platform</sub><br/><a href="https://ndabney562.github.io/hivemind-studio/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-studio">Repository</a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>HiveMind Legal</b><br/><sub>Legal terms & OAuth verification assets</sub><br/><a href="https://ndabney562.github.io/hivemind-studio-legal/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-studio-legal">Repository</a></td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 <br/>
 
