@@ -12,6 +12,9 @@
 
 </div>
 
+> [!TIP]
+> **TL;DR:** Public marketing landing page and privacy documentation for the HiveMind AI (formerly HiveTempo) iOS & macOS app.
+
 <br/>
 
 ## Pages
