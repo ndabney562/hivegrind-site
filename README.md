@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **TL;DR:** Public marketing landing page and privacy documentation for the HiveMind AI (formerly HiveTempo) iOS & macOS app.
+> **TL;DR:** Landing page and privacy documentation for **HiveTempo Studio** — an iPhone studio for publishing to YouTube, Instagram, Facebook, TikTok, and Pinterest with a channel-aware AI coach.
 
 <br/>
 
