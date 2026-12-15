@@ -21,6 +21,12 @@
 - **Clear privacy:** Explains exactly how official account permissions and data are handled.
 
 
+## Inside the App
+
+<div align="center">
+  <img src="docs/screenshots/hivetempo-ios.jpg" width="320" alt="HiveTempo Studio native iOS Today screen">
+</div>
+
 <a id="for-developers"></a>
 <details>
 <summary><b>For Developers — Technical Architecture, Setup &amp; Tests</b></summary>
