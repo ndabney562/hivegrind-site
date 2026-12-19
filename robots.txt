@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ndabney562.github.io/hivetempo-site/sitemap.xml
