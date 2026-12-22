@@ -1,7 +1,7 @@
 {
-  "name": "HiveTempo Studio \u2014 Multi-Brand Creator Studio & Channel-Awar",
-  "short_name": "HiveTempo Studio",
-  "description": "One iOS creator studio for multi-brand publishing via official OAuth (YouTube, Instagram, Facebook, TikTok, Pinterest) paired with a brand-isolated AI coach.",
+  "name": "HiveMind AI",
+  "short_name": "HiveMind AI",
+  "description": "One iPhone and Mac app for the day, AI answers and social media.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#070B14",
