@@ -11,6 +11,6 @@ HiveMind AI is one iPhone and Mac app that plans the day, answers with whichever
 ## Pages
 
 - [index.html](index.html): what the app is.
-- [privacy.html](privacy.html), [terms.html](terms.html), [support.html](support.html): legal and support pages. They still use the app's earlier name, HiveTempo Studio.
+- [privacy.html](privacy.html), [terms.html](terms.html), [support.html](support.html): legal and support pages.
 
 Served by GitHub Pages from the `main` branch.
