@@ -8,7 +8,7 @@
 
 <br/>
 
-<p><a href="https://ndabney562.github.io/hivetempo-site/"><b>Visit Website</b></a> · <a href="#what-this-is">What This Is</a> · <a href="#for-developers">For Developers</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+<p><a href="https://ndabney562.github.io/hivegrind-site/"><b>Visit Website</b></a> · <a href="#what-this-is">What This Is</a> · <a href="#for-developers">For Developers</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
 
 </div>
 
