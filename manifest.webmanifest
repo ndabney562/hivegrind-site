@@ -4,8 +4,8 @@
   "description": "One iPhone and Mac app for the day, AI answers and social media.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#070B14",
-  "theme_color": "#070B14",
+  "background_color": "#0b0816",
+  "theme_color": "#0b0816",
   "icons": [
     {
       "src": "./favicon.svg",
